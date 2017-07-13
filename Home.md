@@ -18,34 +18,31 @@
 
 ## ■ 安装
 
-- CocoaPods 方式
+#### CocoaPods 方式
 
-```
 1. 在Podfile中添加 `pod 'AXKit'` 。
 2. 执行 `pod install` 或者 `pod update` 。
 3. 导入头文件 `<AXKit/AXKit.h>` 。
-```
 
 
-- 静态库方式
 
-```
+#### 静态库方式
+
 1. 下载所有源码。
 2. 把 `AXKit/Products/AXKit.framework` 添加到项目中。
 3. 如果项目中第一次使用静态库，需要在target的Build Setting中
    搜索`Other Linker Flags`
    为`Other Linker Flags`添加`-ObjC` 。
 4. 导入头文件 `<AXKit/AXKit.h>` 。
-```
 
 
-- 手动导入
 
-```
+#### 手动导入
+
 1. 下载所有源码。
 2. 删除 `AXKit` 文件夹下的 `Info.plist` 文件，并把  `AXKit` 文件夹所有源码拖入项目中。
 3. 导入头文件 `"AXKit.h"` 。
-```
+
 
 
 
