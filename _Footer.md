@@ -1,4 +1,4 @@
-[![](https://github.com/xaoxuu/AXKit/raw/master/resources/icons/header.png)](https://axkit.xaoxuu.com)
+[![](https://github.com/xaoxuu/AXKit/raw/master/resources/icons/header.png)](http://xaoxuu.com/index.html#axkit)
 
 
 
