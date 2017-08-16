@@ -1,4 +1,3 @@
-[![](https://github.com/xaoxuu/AXKit/raw/master/resources/icons/header.png)](https://axkit.xaoxuu.com)
 
 
 > 相关资料：
